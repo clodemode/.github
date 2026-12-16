@@ -26,7 +26,7 @@ and Lore, Delivery, The App Casts.
 
 | **Truth** | **Lore** |
 |---|---|
-| What has been checked, written down. | What we have learned, written down. |
+| Truth is truth. | Lore is what is said. |
 | A test that ran, a result that was measured. A claim about your app rests on Truth, not on memory. | Rules, specifications and lessons. An agent reads the Lore for its task before it changes anything. |
 | Used **after** the work. | Used **before** the work. |
 | Kept as `truth` rows, in each app's test suite, and at the push gate that refuses a failing push. | Kept as structured entries: decisions, naming rules, specs, and the reasoning behind them, not scattered through comments and commit messages. Every entry can carry a `dont` (the failure it prevents) and a way to verify it. Hard-won knowledge survives the end of a session instead of being rediscovered by the next one. |
