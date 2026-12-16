@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="CLODE_MODE — an engineering harness built on characters and lore">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="CLODE_MODE — an AI agent harness built on characters and lore">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#e8dcc8"/>
@@ -84,7 +84,7 @@
         fill="#2a2218" text-anchor="middle" letter-spacing="12">CLODE_MODE</text>
 
   <text x="642" y="256" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#5c5040"
-        text-anchor="middle" letter-spacing="4">AN ENGINEERING HARNESS BUILT ON CHARACTERS AND LORE</text>
+        text-anchor="middle" letter-spacing="4">AN AI AGENT HARNESS BUILT ON CHARACTERS AND LORE</text>
 
   <text x="641" y="330" font-family="Georgia,'Times New Roman',serif" font-size="17" font-style="italic"
         fill="#7d6e58" text-anchor="middle" letter-spacing="2">Field to Table Soft Wears &#8212; data you can use</text>
